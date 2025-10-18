@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard" id="dashboard" style="display: none;">
+            <div class="user-avatar" id="user-avatar">U</div>
+            <h2 class="welcome-message">Welcome, <span id="user-display">User</span>!</h2>
+            <p>You have successfully logged in to your account.</p>
+            <p><strong>Email:</strong> <span id="user-email">user@example.com</span></p>
+            <button class="btn logout-btn" id="logout-btn">Logout</button>
+        </div>
+        
+        <div class="loading" id="dashboard-loading" style="padding: 40px; display: block;">
+            <div class="spinner"></div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
